@@ -512,7 +512,9 @@ export default function Portfolio() {
               }}
             >
               <a
-                href="mailto:kodunurirahul581@gmail.com"
+                href="https://mail.google.com/mail/?view=cm&to=kodunurirahul581@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
                 data-cursor="link"
                 data-cursor-label="Email"
                 style={{
@@ -995,7 +997,9 @@ export default function Portfolio() {
               }}
             >
               <a
-                href="mailto:kodunurirahul581@gmail.com"
+                href="https://mail.google.com/mail/?view=cm&to=kodunurirahul581@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
                 data-cursor="link"
                 data-cursor-label="Email"
                 style={{
